@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #FFF8EF;
+    --color-text: #1B1B2F;
+    --color-text-light: #3A3A5A;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-bg: #2B2A6B;
+      --color-text: #FFF8EF;
+      --color-text-light: #D4D1F0;
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-ink font-body antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold tracking-tight;
+  }
+
+  * {
+    @apply border-ink/10;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-indigo ring-offset-2 ring-offset-cream dark:ring-offset-indigo;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .container-main {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section {
+    @apply py-16 sm:py-24 lg:py-32;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-indigo text-cream font-body font-medium rounded-xl
+           hover:bg-indigo-light active:scale-[0.98] transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-indigo focus:ring-offset-2 focus:ring-offset-cream
+           dark:focus:ring-offset-indigo;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-indigo text-indigo font-body font-medium rounded-xl
+           hover:bg-indigo/5 active:scale-[0.98] transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-indigo focus:ring-offset-2 focus:ring-offset-cream
+           dark:focus:ring-offset-indigo;
+  }
+
+  .card {
+    @apply bg-white dark:bg-indigo/30 rounded-2xl shadow-soft p-6 transition-all duration-300
+           hover:shadow-card-hover hover:-translate-y-1;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white dark:bg-indigo/20 border border-ink/20 dark:border-ink/30
+           rounded-xl text-ink placeholder-ink-light/50
+           focus:outline-none focus:ring-2 focus:ring-indigo focus:border-transparent
+           transition-all duration-200;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-ink-light mb-2;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 2px 15px -3px rgba(27, 27, 47, 0.07), 0 10px 20px -2px rgba(27, 27, 47, 0.04);
+  }
+
+  .shadow-card-hover {
+    box-shadow: 0 10px 40px -10px rgba(27, 27, 47, 0.15), 0 2px 10px -2px rgba(27, 27, 47, 0.05);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-wash-indigo {
+    background: linear-gradient(135deg, rgba(43, 42, 107, 0.08) 0%, transparent 60%);
+  }
+
+  .gradient-wash-coral {
+    background: linear-gradient(135deg, rgba(255, 107, 90, 0.08) 0%, transparent 60%);
+  }
+
+  .gradient-wash-teal {
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.08) 0%, transparent 60%);
+  }
+
+  .gradient-wash-marigold {
+    background: linear-gradient(135deg, rgba(255, 183, 3, 0.08) 0%, transparent 60%);
+  }
+
+  .gradient-wash-fuchsia {
+    background: linear-gradient(135deg, rgba(214, 51, 108, 0.08) 0%, transparent 60%);
+  }
+}
