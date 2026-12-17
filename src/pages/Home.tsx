@@ -71,7 +71,7 @@ export function Home() {
                   <strong>Key decisions:</strong> 1) 3D hero scenes build emotional trust before showing UI; 2) Search is prominent but not overwhelming; 3) Steps use progressive disclosure — measure, choose, wear maps to the user journey; 4) Saree Reuse gets equal hero weight as core feature; 5) Phone mockup auto-plays for portfolio visitors but pauses on interaction.
                 </p>
                 <p>
-                  <strong>Next step:</strong> Build the Find Tailors page with filters, then Tailor Profile with booking flow.
+                  <strong>Current prototype:</strong> Tailor discovery, booking confirmation, and order-tracking are frontend demonstrations; a live directory and booking service are not connected.
                 </p>
               </div>
             </details>
